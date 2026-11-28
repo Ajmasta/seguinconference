@@ -1,0 +1,40 @@
+<!doctype html>
+<!-- Social share card (1200x630). Regenerate public/og-image.jpg with og/render.sh after editing. -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: #061226; }
+  .card { position: relative; width: 1200px; height: 630px; color: #fff; font-family: Inter, sans-serif; }
+  .bg { position: absolute; inset: 0; background: url('../src/assets/images/hero-beam.jpg') right -40px bottom 0 / auto 135% no-repeat; }
+  .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(6,18,38,.96) 0%, rgba(6,18,38,.82) 45%, rgba(6,18,38,.15) 100%); }
+  .copy { position: absolute; left: 72px; top: 64px; bottom: 64px; width: 760px; display: flex; flex-direction: column; }
+  .brand { display: flex; align-items: center; gap: 14px; font: 700 20px Montserrat, sans-serif; letter-spacing: .14em; color: #C9D6EE; }
+  .brand img { height: 46px; }
+  h1 { font: 800 136px/0.92 Montserrat, sans-serif; margin: 34px 0 18px; letter-spacing: -0.01em; }
+  .sub { font: 700 30px/1.25 Montserrat, sans-serif; color: #DCE7FF; margin: 0; }
+  .meta { margin-top: auto; display: flex; align-items: center; gap: 18px; font: 600 26px Inter, sans-serif; }
+  .date { background: #2563EB; padding: 12px 20px; border-radius: 10px; font-family: Montserrat, sans-serif; font-weight: 800; letter-spacing: .02em; }
+  .free { color: #8FB4FF; }
+  .mark { position: absolute; right: 70px; top: 88px; width: 300px; height: 380px; display: flex; align-items: center; justify-content: center; }
+  .mark::before { content: ""; position: absolute; inset: -70px; background: radial-gradient(closest-side, rgba(6,18,38,.78), rgba(6,18,38,0)); }
+  .mark img { position: relative; height: 380px; filter: drop-shadow(0 6px 24px rgba(0,0,0,.5)); }
+  .url { position: absolute; right: 64px; bottom: 64px; font: 600 22px Inter, sans-serif; color: #DCE7FF; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="bg"></div>
+    <div class="shade"></div>
+    <div class="copy">
+      <div class="brand">STUDENT-LED · NATIONAL</div>
+      <h1>SCPEC 2027</h1>
+      <p class="sub">Séguin Canadian POCUS<br />Education Conference</p>
+      <div class="meta"><span class="date">SAT · JAN 9, 2027</span><span>1–4 PM EST</span><span class="free">Free · On Zoom</span></div>
+    </div>
+    <div class="mark"><img src="../src/assets/logo/scpec-logo.png" alt="" /></div>
+    <div class="url">seguincpec.ca</div>
+  </div>
+</body>
+</html>
