@@ -6,9 +6,9 @@ import site from '../content/en/site.json';
 import { url } from '../lib/url';
 import cardiacScreen from '../assets/images/cardiac-screen.jpg';
 
-// Prizes stay hidden until Finance and the POCUS Journal confirm (HANDOFF.md section 4).
-// Set SHOW_PRIZES to true and write the confirmed wording below once approved.
-const SHOW_PRIZES = false;
+// Wording matches the Instagram launch post approved by VP Research (Dec 2026).
+// Amounts are not confirmed yet, so keep it general ("funding to implement").
+const SHOW_PRIZES = true;
 
 const glance = [
   { icon: 'users', label: 'Team', value: '1–4 students', text: 'Solo entries welcome. Teams can mix schools.' },
@@ -34,7 +34,7 @@ import { hasArchive } from '../lib/content';
 ---
 <Base
   title="Case Competition · SCPEC 2027"
-  description="Teams of 1 to 4 Canadian medical students pitch a plan to improve POCUS teaching at their school. 350-word abstract, 7-minute pitch. Team registration closes December 25, 2026."
+  description="Teams of 1 to 4 Canadian medical students pitch a plan to improve POCUS teaching at their school. 350-word abstract, 7-minute pitch. Winners receive funding to implement their project and publication in the POCUS Journal. Team registration closes December 25, 2026."
   current="case-competition"
 >
   <section style="background:#fff">
@@ -113,8 +113,13 @@ import { hasArchive } from '../lib/content';
     <div class="extras">
       {SHOW_PRIZES && (
         <div class="extra extra--pale">
-          <span class="head" style="font-size:24px">Prizes &amp; publication</span>
-          <span style="font-size:16px;line-height:1.6;color:var(--grey-dark)">[Confirmed prizes go here.]</span>
+          <span class="head" style="font-size:24px">Win funding. Get published.</span>
+          <ul class="submit-list">
+            <li><strong>Funding</strong> to implement your winning project at your school.</li>
+            <li><strong>Publication:</strong> winning abstracts are published in the POCUS Journal.</li>
+            <li><strong>Visibility:</strong> your abstract featured on the SCPEC website.</li>
+            <li><strong>Feedback:</strong> pitch live to a panel of judges.</li>
+          </ul>
         </div>
       )}
       <div class="extra card">

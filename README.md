@@ -36,7 +36,7 @@ Anything still unconfirmed carries a `data-placeholder` attribute in the HTML. T
 
 - Register / team registration links (`site.json`, set the `...IsPlaceholder` flags to `false` when real)
 - Speakers, headshots, judges (`speakers.json`)
-- Prizes: hidden on the Case Competition page (`SHOW_PRIZES` in `src/pages/case-competition.astro`)
+- Prizes: shown on the Case Competition page with general wording ("funding to implement", POCUS Journal publication), no amounts. Toggle with `SHOW_PRIZES` in `src/pages/case-competition.astro`
 - Run-of-show times (`agenda.json`, set `provisional` to `false`)
 - 2021–2025 winners, themes and abstracts (`archive/*.json`)
 - Ryan Séguin tribute wording (Home and About pages)
